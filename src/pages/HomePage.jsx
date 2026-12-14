@@ -74,12 +74,17 @@ export function HomePage() {
               welcome!!
             </p>
             <div class="mt-7 flex flex-wrap gap-3">
-              <a
-                href="#live"
+              <button
+                type="button"
+                onClick={() =>
+                  document
+                    .getElementById("live")
+                    ?.scrollIntoView({ behavior: "smooth", block: "start" })
+                }
                 class="rounded-full bg-[#c62828] px-6 py-3 font-bold text-white hover:bg-[#a81f1f]"
               >
                 See live dates
-              </a>
+              </button>
               <a
                 href="/contact"
                 class="rounded-full border-2 border-[#d8a441] px-6 py-3 font-bold text-[#d8a441] hover:bg-[#d8a441]/10"
