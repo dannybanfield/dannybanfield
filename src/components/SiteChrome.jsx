@@ -1,5 +1,6 @@
 import { For } from "solid-js";
 import vinylBg from "~/assets/vinyl-bg.webp";
+import tipJarQr from "~/assets/DB-qr.png";
 import { venues, mapsUrl, formatGigDate } from "~/data/gigs";
 
 const NAV = [
@@ -53,8 +54,28 @@ export function PageShell(props) {
     >
       <SiteNav current={props.current} />
       <main class="mx-auto max-w-6xl px-4">{props.children}</main>
+      <TipJar />
       <SiteFooter />
     </div>
+  );
+}
+
+export function TipJar() {
+  return (
+    <section class="mx-auto max-w-6xl px-4 pb-2 text-center">
+      <a
+        href="https://www.paypal.com/ncp/payment/45M5A6A3C93JW"
+        target="_blank"
+        rel="noreferrer"
+        class="inline-flex flex-col items-center text-[#f5f0e6] hover:text-[#d8a441] transition-colors"
+      >
+        <span class="bg-white p-2 rounded-xl shadow-lg inline-block">
+          <img src={tipJarQr} alt="Tip Danny QR Code" class="w-24 h-24 sm:w-28 sm:h-28" />
+        </span>
+        <span class="mt-2 font-semibold">Danny's Tip Jar at PayPal</span>
+        <span class="text-sm text-[#d8c8af]">Scan or tap — thank you! ✌️❤️🎶</span>
+      </a>
+    </section>
   );
 }
 
