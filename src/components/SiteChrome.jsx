@@ -1,0 +1,137 @@
+import { For } from "solid-js";
+import vinylBg from "~/assets/vinyl-bg.webp";
+import { venues, mapsUrl, formatGigDate } from "~/data/gigs";
+
+const NAV = [
+  ["Home", "/"],
+  ["Live", "/#live"],
+  ["About", "/#about"],
+  ["Watch", "/media"],
+  ["Beaver & Tails", "/beaver-and-tails"],
+  ["Book Danny", "/contact"],
+];
+
+export function SiteNav(props) {
+  return (
+    <header class="sticky top-0 z-40 bg-black/85 backdrop-blur border-b border-[#d8a441]/30">
+      <div class="mx-auto max-w-6xl px-4 py-3 flex flex-wrap items-center justify-between gap-x-6 gap-y-2">
+        <a href="/" class="font-display text-lg sm:text-xl tracking-wide text-[#d8a441]">
+          DANNY BANFIELD
+        </a>
+        <nav class="flex flex-wrap gap-x-4 gap-y-1 text-sm sm:text-base font-semibold">
+          <For each={NAV}>
+            {([label, href]) => (
+              <a
+                href={href}
+                class={
+                  props.current === label
+                    ? "text-[#d8a441] border-b-2 border-[#c62828] pb-0.5"
+                    : "text-[#f5f0e6] hover:text-[#d8a441] pb-0.5"
+                }
+              >
+                {label}
+              </a>
+            )}
+          </For>
+        </nav>
+      </div>
+    </header>
+  );
+}
+
+export function PageShell(props) {
+  return (
+    <div
+      class="min-h-dvh text-[#f5f0e6]"
+      style={{
+        "background-image": `linear-gradient(rgba(8,5,3,0.28), rgba(8,5,3,0.45)), url(${vinylBg})`,
+        "background-size": "max(1300px, 100vw) auto",
+        "background-position": "center top",
+        "background-repeat": "repeat-y",
+        "background-color": "#0a0705",
+      }}
+    >
+      <SiteNav current={props.current} />
+      <main class="mx-auto max-w-6xl px-4">{props.children}</main>
+      <SiteFooter />
+    </div>
+  );
+}
+
+export function SiteFooter() {
+  return (
+    <footer class="mx-auto max-w-6xl px-4 pb-10 pt-4 text-center text-[#d8c8af]">
+      <p>
+        <a class="hover:text-[#d8a441]" href="mailto:danny@dannybanfield.com">
+          danny@dannybanfield.com
+        </a>
+        {"  ·  "}
+        <a class="hover:text-[#d8a441]" href="https://www.dannybanfield.com">
+          www.dannybanfield.com
+        </a>
+      </p>
+      <p class="mt-2 text-sm">Sing ya there ✌️❤️🎶</p>
+    </footer>
+  );
+}
+
+export function GigCard(props) {
+  const venue = () => venues[props.gig.venue];
+  return (
+    <article class="flex gap-4 rounded-2xl border border-[#d8a441]/40 bg-[#140e0a]/90 p-4 sm:p-5 shadow-lg">
+      <img
+        src={venue().logo}
+        alt={`${venue().name} logo`}
+        class="h-16 w-16 sm:h-20 sm:w-20 shrink-0 rounded-xl object-cover bg-[#faf3e3]"
+        loading="lazy"
+      />
+      <div class="min-w-0 flex-1">
+        <p class="text-xs sm:text-sm font-bold tracking-widest text-[#d8a441]">
+          {formatGigDate(props.gig.date)}
+        </p>
+        <h3 class="font-display text-xl sm:text-2xl leading-tight">
+          {props.gig.title} — {venue().name}
+        </h3>
+        <p class="text-[#d8c8af]">
+          {venue().town} · {props.gig.time}
+        </p>
+        <p class="mt-1 flex flex-wrap gap-x-4 gap-y-1 text-sm">
+          <span class="text-[#d8c8af]/90">{venue().address}</span>
+          <a
+            class="font-semibold text-[#d8a441] hover:underline"
+            href={mapsUrl(venue())}
+            target="_blank"
+            rel="noreferrer"
+          >
+            📍 Map &amp; directions
+          </a>
+          {props.gig.facebook && (
+            <a
+              class="font-semibold text-[#d8a441] hover:underline"
+              href={props.gig.facebook}
+              target="_blank"
+              rel="noreferrer"
+            >
+              Facebook event
+            </a>
+          )}
+        </p>
+      </div>
+    </article>
+  );
+}
+
+export function BookingStrip(props) {
+  return (
+    <section class="my-10 rounded-3xl bg-[#c62828] px-6 py-8 text-center shadow-xl">
+      <h2 class="font-display text-3xl sm:text-4xl">{props.heading}</h2>
+      <p class="mt-2 font-semibold text-[#faf3e3]">{props.sub}</p>
+      <a
+        href="mailto:danny@dannybanfield.com"
+        class="mt-5 inline-block rounded-full bg-[#faf3e3] px-6 py-2.5 font-bold text-[#8e1414] hover:bg-white"
+      >
+        danny@dannybanfield.com
+      </a>
+    </section>
+  );
+}

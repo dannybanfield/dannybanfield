@@ -5,3 +5,10 @@
 .video-iframe {
   max-width: 100%;
 }
+.font-display {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+body {
+  background-color: #0a0705;
+}
