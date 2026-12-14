@@ -1,6 +1,17 @@
 import { For } from "solid-js";
 import vinylBg from "~/assets/vinyl-bg.webp";
 import tipJarQr from "~/assets/DB-qr.png";
+import facebookIcon from "~/assets/logo-facebook.png";
+import instagramIcon from "~/assets/logo-instagram.png";
+import youtubeIcon from "~/assets/logo-youtube.png";
+import soundcloudIcon from "~/assets/logo-soundcloud.png";
+
+const SOCIALS = [
+  ["Facebook", "https://www.facebook.com/danny.banfield/", facebookIcon],
+  ["Instagram", "https://www.instagram.com/dannybanfield", instagramIcon],
+  ["YouTube", "https://www.youtube.com/user/DannyBanfield", youtubeIcon],
+  ["SoundCloud", "https://soundcloud.com/banfieldd", soundcloudIcon],
+];
 import { venues, mapsUrl, formatGigDate } from "~/data/gigs";
 
 const NAV = [
@@ -55,6 +66,7 @@ export function PageShell(props) {
       <SiteNav current={props.current} />
       <main class="mx-auto max-w-6xl px-4">{props.children}</main>
       <TipJar />
+      <SocialsRow />
       <SiteFooter />
     </div>
   );
@@ -75,6 +87,30 @@ export function TipJar() {
         <span class="mt-2 font-semibold">Danny's Tip Jar at PayPal</span>
         <span class="text-sm text-[#d8c8af]">Scan or tap — thank you! ✌️❤️🎶</span>
       </a>
+    </section>
+  );
+}
+
+export function SocialsRow() {
+  return (
+    <section class="mx-auto max-w-6xl px-4 pt-6 pb-2 text-center">
+      <div class="flex flex-wrap justify-center gap-3 sm:gap-4">
+        <For each={SOCIALS}>
+          {([label, href, icon]) => (
+            <a
+              href={href}
+              target="_blank"
+              rel="noreferrer"
+              class="flex items-center gap-2 rounded-full border border-[#d8a441]/50 bg-[#140e0a]/90 py-2 pl-2 pr-4 font-semibold text-[#f5f0e6] hover:text-[#d8a441] hover:border-[#d8a441] transition-colors"
+            >
+              <span class="bg-[#faf3e3] rounded-full p-1.5 inline-flex">
+                <img src={icon} alt="" class="w-5 h-5" />
+              </span>
+              {label}
+            </a>
+          )}
+        </For>
+      </div>
     </section>
   );
 }
