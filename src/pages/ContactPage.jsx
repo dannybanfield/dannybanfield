@@ -36,28 +36,28 @@ export function ContactPage(props) {
             {/* <div class="divider divider-horizontal hidden md:inline" /> */}
             <div class="flex flex-col basis-1/4 px-8 gap-2">
               <p class="flex-row py-2 text-3xl gradient-text text-center">Social Media</p>
-              <p class="bg-banfield text-black text-sm rounded-xl p-2 self-center max-w-32 xl:max-w-fit">
+              <p class="bg-[#faf3e3] text-black text-sm rounded-xl p-2 self-center shadow-lg">
                 <a href="https://www.instagram.com/dannybanfield" class="link">
                   <img src={Instagram} height="24" width="24" alt="Instagram" class="inline"></img>
-                  <span class="ps-2 font-bold no-underline hidden xl:inline">Danny on Instagram</span>
+                  <span class="ps-2 font-bold no-underline">Danny on Instagram</span>
                 </a>
               </p>
-              <p class="bg-banfield text-black text-sm rounded-xl p-2 self-center max-w-32 xl:max-w-fit">
+              <p class="bg-[#faf3e3] text-black text-sm rounded-xl p-2 self-center shadow-lg">
                 <a href="https://www.facebook.com/danny.banfield/" class="link">
                   <img src={Facebook} height="24" width="24" alt="Facebook" class="inline"></img>
-                  <span class="ps-2 font-bold no-underline hidden xl:inline">Danny on Facebook</span>
+                  <span class="ps-2 font-bold no-underline">Danny on Facebook</span>
                 </a>
               </p>
-              <p class="bg-banfield text-black text-sm rounded-xl p-2 self-center max-w-32 xl:max-w-fit">
+              <p class="bg-[#faf3e3] text-black text-sm rounded-xl p-2 self-center shadow-lg">
                 <a href="https://www.youtube.com/user/DannyBanfield" class="link">
                   <img src={YouTube} height="24" width="24" alt="YouTube" class="inline"></img>
-                  <span class="ps-2 font-bold no-underline hidden xl:inline">Danny on YouTube</span>
+                  <span class="ps-2 font-bold no-underline">Danny on YouTube</span>
                 </a>
               </p>
-              <p class="bg-banfield text-black text-sm rounded-xl p-2 self-center max-w-32 xl:max-w-fit">
+              <p class="bg-[#faf3e3] text-black text-sm rounded-xl p-2 self-center shadow-lg">
                 <a href="https://soundcloud.com/banfieldd" class="link">
                   <img src={SoundCloud} height="24" width="24" alt="SoundCloud" class="inline"></img>
-                  <span class="ps-2 font-bold no-underline hidden xl:inline">Danny on SoundCloud</span>
+                  <span class="ps-2 font-bold no-underline">Danny on SoundCloud</span>
                 </a>
               </p>
             </div>
@@ -70,7 +70,7 @@ export function ContactPage(props) {
               </p>
               <p class="flex-row py-2 text-3xl gradient-text text-center">Request A Song!</p>
               <p class="flex-row py-1">
-                Want to make a special request for an upcoming show? Feel free to make a request through the <em>Live Show Song Request</em> <a href="#book" class="link text-banfield">request form</a>form below!
+                Want to make a special request for an upcoming show? Feel free to make a request through the <em>Live Show Song Request</em> <a href="#book" class="link text-banfield">request form</a> below!
               </p>
             </div>
           </div>
