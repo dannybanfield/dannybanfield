@@ -47,7 +47,6 @@ export const gigs = [
     act: "Danny Banfield",
     venue: "eliTrix",
     time: "6 p.m.",
-    facebook: "https://www.facebook.com/events/2062607554281174/",
   },
   {
     date: "2026-12-18",
