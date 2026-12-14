@@ -3,6 +3,7 @@ import { useNavigate } from "@solidjs/router";
 import { Title, Meta } from "@solidjs/meta";
 
 import { Navbar } from "~/components/Navbar";
+import { vinylBackgroundStyle } from "~/components/SiteChrome";
 import { BackToTop } from "~/components/BackToTop";
 import { SpotifyTrack } from "~/components/SpotifyTrack";
 import { SlideShow } from "~/components/SlideShow";
@@ -72,7 +73,7 @@ export function MediaPage(props) {
     <Title>Media - Danny Banfield</Title>
     <Meta name="description" content="Watch videos and listen to music by Danny Banfield. View photo gallery and Spotify tracks from this Atlantic Canadian musician." />
     
-    <div class="flex flex-col min-h-dvh bg-black text-white bg-gradient-to-b from-black to-yellow-900 to-90% pb-4">
+    <div class="flex flex-col min-h-dvh text-white pb-4" style={vinylBackgroundStyle}>
       <div class="flex flex-col normal-container justify-around text-center m-0 p-0">
         <Navbar />
         <main class="px-5">

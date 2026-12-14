@@ -51,18 +51,17 @@ export function SiteNav(props) {
   );
 }
 
+export const vinylBackgroundStyle = {
+  "background-image": `linear-gradient(rgba(8,5,3,0.28), rgba(8,5,3,0.45)), url(${vinylBg})`,
+  "background-size": "max(1300px, 100vw) auto",
+  "background-position": "center top",
+  "background-repeat": "repeat-y",
+  "background-color": "#0a0705",
+};
+
 export function PageShell(props) {
   return (
-    <div
-      class="min-h-dvh text-[#f5f0e6]"
-      style={{
-        "background-image": `linear-gradient(rgba(8,5,3,0.28), rgba(8,5,3,0.45)), url(${vinylBg})`,
-        "background-size": "max(1300px, 100vw) auto",
-        "background-position": "center top",
-        "background-repeat": "repeat-y",
-        "background-color": "#0a0705",
-      }}
-    >
+    <div class="min-h-dvh text-[#f5f0e6]" style={vinylBackgroundStyle}>
       <SiteNav current={props.current} />
       <main class="mx-auto max-w-6xl px-4">{props.children}</main>
       <TipJar />

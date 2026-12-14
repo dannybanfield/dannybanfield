@@ -1,10 +1,11 @@
 import { Title } from "@solidjs/meta";
 import { A } from "@solidjs/router";
+import { vinylBackgroundStyle } from "~/components/SiteChrome";
 
 export function NotFoundPage() {
   return (<>
     <Title>404 - Not Found | Danny Banfield</Title>
-    <div class="h-dvh text-gray-700 bg-neutral-700">
+    <div class="h-dvh text-[#f5f0e6]" style={vinylBackgroundStyle}>
       <main class="text-center mx-autop-4">
         <h1 class="max-6-xs text-6xl text-orange-500 font-thin uppercase my-16">
           Not Found

@@ -1,5 +1,6 @@
 import { Title, Meta } from "@solidjs/meta";
 import { Navbar } from "~/components/Navbar";
+import { vinylBackgroundStyle } from "~/components/SiteChrome";
 import { BackToTop } from "~/components/BackToTop";
 import Facebook from "~/assets/logo-facebook.png";
 import Instagram from "~/assets/logo-instagram.png";
@@ -16,7 +17,7 @@ export function ContactPage(props) {
       <Title>Contact - Danny Banfield</Title>
       <Meta name="description" content="Contact Danny Banfield for booking, song requests, and musical entertainment. Email, phone, and social media contact information." />
       
-      <div class="flex flex-col min-h-dvh bg-black text-white bg-gradient-to-b from-black to-yellow-900 to-90% pb-4">
+      <div class="flex flex-col min-h-dvh text-white pb-4" style={vinylBackgroundStyle}>
       <div class="flex flex-col normal-container justify-around text-center m-0 p-0">
         <Navbar />
         <main>
