@@ -18,7 +18,7 @@ const NAV = [
   ["Home", "/"],
   ["Live", "/#live"],
   ["About", "/#about"],
-  ["Watch", "/media"],
+  ["Media", "/media"],
   ["Beaver & Tails", "/beaver-and-tails"],
   ["Book Danny", "/contact"],
 ];

@@ -192,8 +192,7 @@ export function HomePage() {
             </li>
             <li>
               🎸 Host of the weekly Dan's Jam open mic at Eli + Trix in Mahone Bay and
-              the Shipwright Kitchen Party; fronts Beaver &amp; Tails, with
-              Darlene Guité singing alongside him. Ten years at Long &amp;
+              the Shipwright Kitchen Party; fronts Beaver &amp; Tails. Ten years at Long &amp;
               McQuade widened the network of friends, fans, and jammers.
             </li>
             <li>
