@@ -7,7 +7,7 @@ import BeaverLogo from "~/assets/beaver-tails-logo.png";
 
 export function HomePage() {
   const next = () => upcomingGigs().slice(0, 3);
-  const all = () => upcomingGigs();
+  const more = () => upcomingGigs().slice(3);
   return (
     <>
       <Title>Danny Banfield - Classic Songs You Forgot You Loved</Title>
@@ -69,10 +69,14 @@ export function HomePage() {
             <For each={next()}>{(gig) => <GigCard gig={gig} />}</For>
           </div>
 
-          <h3 class="font-display mt-10 text-3xl text-[#d8a441]">All upcoming shows</h3>
-          <div class="mt-5 grid gap-4">
-            <For each={all()}>{(gig) => <GigCard gig={gig} />}</For>
-          </div>
+          {more().length > 0 && (
+            <>
+              <h3 class="font-display mt-10 text-3xl text-[#d8a441]">More upcoming shows</h3>
+              <div class="mt-5 grid gap-4">
+                <For each={more()}>{(gig) => <GigCard gig={gig} />}</For>
+              </div>
+            </>
+          )}
           <p class="mt-5 text-[#d8c8af]">
             Recurring: <strong class="text-[#f5f0e6]">Dan's Jam</strong> every
             Thursday at Eli + Trix in Mahone Bay — 6 p.m. October to May, 7
