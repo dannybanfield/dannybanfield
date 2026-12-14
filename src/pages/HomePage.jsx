@@ -1,13 +1,48 @@
 import { Title, Meta } from "@solidjs/meta";
-import { For } from "solid-js";
+import { For, createSignal } from "solid-js";
 import { PageShell, GigCard, BookingStrip } from "~/components/SiteChrome";
-import { upcomingGigs } from "~/data/gigs";
+import { upcomingGigs, venues, mapsUrl, formatGigDate } from "~/data/gigs";
 import DanBar from "~/assets/DanBar.webp";
 import BeaverLogo from "~/assets/beaver-tails-logo.png";
 
+function CompactGigRow(props) {
+  const venue = () => venues[props.gig.venue];
+  return (
+    <li class="flex flex-wrap items-baseline gap-x-3 gap-y-0.5 border-b border-[#d8a441]/20 py-2.5 text-sm sm:text-base">
+      <span class="font-bold tracking-wide text-[#d8a441] whitespace-nowrap">
+        {formatGigDate(props.gig.date)}
+      </span>
+      <span class="font-semibold">
+        {props.gig.title} — {venue().name}, {venue().town}
+      </span>
+      <span class="text-[#d8c8af]">{props.gig.time}</span>
+      <span class="ml-auto flex gap-3 whitespace-nowrap">
+        <a class="font-semibold text-[#d8a441] hover:underline" href={mapsUrl(venue())} target="_blank" rel="noreferrer">
+          📍 Map
+        </a>
+        {props.gig.facebook && (
+          <a class="font-semibold text-[#d8a441] hover:underline" href={props.gig.facebook} target="_blank" rel="noreferrer">
+            Facebook event
+          </a>
+        )}
+      </span>
+    </li>
+  );
+}
+
 export function HomePage() {
+  const [showAll, setShowAll] = createSignal(false);
   const next = () => upcomingGigs().slice(0, 3);
-  const more = () => upcomingGigs().slice(3);
+  const withinMonth = () => {
+    const cutoff = new Date();
+    cutoff.setDate(cutoff.getDate() + 31);
+    return upcomingGigs().filter((g) => new Date(`${g.date}T12:00:00`) <= cutoff);
+  };
+  const furtherOut = () => {
+    const cutoff = new Date();
+    cutoff.setDate(cutoff.getDate() + 31);
+    return upcomingGigs().filter((g) => new Date(`${g.date}T12:00:00`) > cutoff);
+  };
   return (
     <>
       <Title>Danny Banfield - Classic Songs You Forgot You Loved</Title>
@@ -69,13 +104,31 @@ export function HomePage() {
             <For each={next()}>{(gig) => <GigCard gig={gig} />}</For>
           </div>
 
-          {more().length > 0 && (
-            <>
-              <h3 class="font-display mt-10 text-3xl text-[#d8a441]">More upcoming shows</h3>
-              <div class="mt-5 grid gap-4">
-                <For each={more()}>{(gig) => <GigCard gig={gig} />}</For>
-              </div>
-            </>
+          <p class="mt-6">
+            <button
+              type="button"
+              onClick={() => setShowAll(!showAll())}
+              class="font-bold text-[#d8a441] underline decoration-[#c62828] decoration-2 underline-offset-4 hover:text-[#faf3e3]"
+              aria-expanded={showAll()}
+            >
+              {showAll() ? "Hide the full list ▴" : "See all upcoming gigs ▾"}
+            </button>
+          </p>
+          {showAll() && (
+            <div class="mt-4 rounded-2xl border border-[#d8a441]/40 bg-[#140e0a]/90 px-5 py-3 shadow-lg">
+              <h3 class="font-display pt-2 text-2xl text-[#d8a441]">The next month of gigs</h3>
+              <ul>
+                <For each={withinMonth()}>{(gig) => <CompactGigRow gig={gig} />}</For>
+              </ul>
+              {furtherOut().length > 0 && (
+                <>
+                  <h4 class="font-display pt-4 text-xl text-[#d8a441]">Further out</h4>
+                  <ul>
+                    <For each={furtherOut()}>{(gig) => <CompactGigRow gig={gig} />}</For>
+                  </ul>
+                </>
+              )}
+            </div>
           )}
           <p class="mt-5 text-[#d8c8af]">
             Recurring: <strong class="text-[#f5f0e6]">Dan's Jam</strong> every
