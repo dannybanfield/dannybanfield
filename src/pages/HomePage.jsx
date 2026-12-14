@@ -240,8 +240,11 @@ export function HomePage() {
                 joy. He has been known to create parties from groups of
                 strangers, encouraging an interactive, communal musical
                 experience. Hosting numerous local jams - including currently
-                the weekly Dan's Jam at Eli + Trix in Mahone Bay, Nova Scotia -
-                and a 10-year stint at Long &amp; McQuade further widened
+                the weekly Dan's Jam at Eli + Trix in Mahone Bay, Nova Scotia,
+                and the Kitchen Party at Shipwright Brewery in Lunenburg - and
+                fronting Beaver &amp; Tails, his all Classic Canadian Content
+                party band, plus a 10-year stint at Long &amp; McQuade further
+                widened
                 Danny's network of friends, fans, and jammers.
               </p>
               <p class="mt-4">
