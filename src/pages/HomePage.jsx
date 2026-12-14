@@ -49,7 +49,7 @@ export function HomePage() {
       <Title>Danny Banfield - Classic Songs You Forgot You Loved</Title>
       <Meta
         name="description"
-        content="Danny Banfield — Classic Songs You Forgot You Loved. Live dates, Dan's Jam, Kitchen Party, Beaver & Tails, and booking for solo, duo, trio or full band with production."
+        content="Danny Banfield — Classic Songs You Forgot You Loved. Live dates, Dan's Jam open mic, Kitchen Party, Beaver & Tails, and booking for solo, duo, trio or full band with production."
       />
       <PageShell current="Home">
         {/* ---------- HERO ---------- */}
@@ -132,7 +132,7 @@ export function HomePage() {
             </div>
           )}
           <p class="mt-5 text-[#d8c8af]">
-            Recurring: <strong class="text-[#f5f0e6]">Dan's Jam</strong> every
+            Recurring: <strong class="text-[#f5f0e6]">Dan's Jam open mic</strong> every
             Thursday at Eli + Trix in Mahone Bay — 6 p.m. October to May, 7
             p.m. June to September. DM Danny to do a set!{" "}
             <strong class="text-[#f5f0e6]">Kitchen Party</strong> every second
@@ -145,9 +145,9 @@ export function HomePage() {
           <h2 class="font-display text-4xl text-[#d8a441]">Three ways to sing along</h2>
           <div class="mt-6 grid gap-5 md:grid-cols-3">
             <article class="rounded-2xl border border-[#d8a441]/40 border-t-4 border-t-[#d8a441] bg-[#140e0a]/90 p-6">
-              <h3 class="font-display text-2xl">Dan's Jam</h3>
+              <h3 class="font-display text-2xl">Dan's Jam — Open Mic</h3>
               <p class="mt-3 text-[#d8c8af]">
-                Thursdays at Eli + Trix in Mahone Bay. The grooviest musical
+                Open mic Thursdays at Eli + Trix in Mahone Bay. The grooviest musical
                 community in the South Shore.
               </p>
             </article>
@@ -191,7 +191,7 @@ export function HomePage() {
               and consulting.
             </li>
             <li>
-              🎸 Host of the weekly Dan's Jam at Eli + Trix in Mahone Bay and
+              🎸 Host of the weekly Dan's Jam open mic at Eli + Trix in Mahone Bay and
               the Shipwright Kitchen Party; fronts Beaver &amp; Tails, with
               Darlene Guité singing alongside him. Ten years at Long &amp;
               McQuade widened the network of friends, fans, and jammers.
@@ -240,7 +240,7 @@ export function HomePage() {
                 joy. He has been known to create parties from groups of
                 strangers, encouraging an interactive, communal musical
                 experience. Hosting numerous local jams - including currently
-                the weekly Dan's Jam at Eli + Trix in Mahone Bay, Nova Scotia,
+                the weekly Dan's Jam open mic at Eli + Trix in Mahone Bay, Nova Scotia,
                 and the Kitchen Party at Shipwright Brewery in Lunenburg - and
                 fronting Beaver &amp; Tails, his all Classic Canadian Content
                 party band, plus a 10-year stint at Long &amp; McQuade further

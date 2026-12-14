@@ -43,7 +43,7 @@ export const venues = {
 export const gigs = [
   {
     date: "2026-12-17",
-    title: "Dan's Jam",
+    title: "Dan's Jam (Open Mic)",
     act: "Danny Banfield",
     venue: "eliTrix",
     time: "6 p.m.",
