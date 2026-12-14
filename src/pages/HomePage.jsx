@@ -32,6 +32,7 @@ function CompactGigRow(props) {
 
 export function HomePage() {
   const [showAll, setShowAll] = createSignal(false);
+  const [showBio, setShowBio] = createSignal(false);
   const next = () => upcomingGigs().slice(0, 3);
   const withinMonth = () => {
     const cutoff = new Date();
@@ -177,13 +178,89 @@ export function HomePage() {
         {/* ---------- ABOUT ---------- */}
         <section id="about" class="scroll-mt-24 py-6">
           <h2 class="font-display text-4xl text-[#d8a441]">About Danny</h2>
-          <p class="mt-4 max-w-3xl text-lg text-[#d8c8af]">
-            Entertaining since his teens — CJCH radio in the '80s, fronting
-            The Luv Handles and The Laughing Freemen, ten years at Long &amp;
-            McQuade — Danny hosts Dan's Jam, the Shipwright Kitchen Party, and
-            fronts Beaver &amp; Tails, with Darlene Guité singing alongside
-            him. Expect singalongs, laughter, memories and new friends.
+          <ul class="mt-5 grid max-w-3xl gap-3 text-lg text-[#d8c8af]">
+            <li>
+              🎙️ Entertaining since childhood — voice, ukulele, and a box of
+              rice for percussion on the Stampeders' “Sweet City Woman,” the
+              first offering in the Songversation that continues to this day.
+            </li>
+            <li>
+              📻 Radio in the '80s (CJCH 920 AM), professional music career
+              from the '90s — The Luv Handles, then fronting The Laughing
+              Freemen, plus management, recording, publicity, tech, teaching,
+              and consulting.
+            </li>
+            <li>
+              🎸 Host of the weekly Dan's Jam at Eli + Trix in Mahone Bay and
+              the Shipwright Kitchen Party; fronts Beaver &amp; Tails, with
+              Darlene Guité singing alongside him. Ten years at Long &amp;
+              McQuade widened the network of friends, fans, and jammers.
+            </li>
+            <li>
+              🎶 Solo, with an accompanist, or with the full band — an uncanny
+              ability to field requests for classic tracks, and a rich,
+              strong, expressive voice. Expect singalongs, laughter, and new
+              memories with new friends.
+            </li>
+          </ul>
+          <p class="mt-6">
+            <button
+              type="button"
+              onClick={() => setShowBio(!showBio())}
+              class="font-bold text-[#d8a441] underline decoration-[#c62828] decoration-2 underline-offset-4 hover:text-[#faf3e3]"
+              aria-expanded={showBio()}
+            >
+              {showBio() ? "Hide the complete bio ▴" : "Read Danny's complete bio ▾"}
+            </button>
           </p>
+          {showBio() && (
+            <div class="mt-4 max-w-3xl rounded-2xl border border-[#d8a441]/40 bg-[#140e0a]/90 px-6 py-5 text-lg leading-relaxed text-[#d8c8af] shadow-lg">
+              <p>
+                Danny Banfield has been entertaining since childhood, when he
+                used his voice, a ukulele, and a box of rice for percussion to
+                deliver a rockin' rendition of the Stampeders' "Sweet City
+                Woman." It was his first offering in the Songversation that
+                continues to this day. Countless house parties and basement
+                jams in the North End of Halifax were a training ground for
+                the young songster.
+              </p>
+              <p class="mt-4">
+                His work in radio (CJCH 920 AM) in the '80s encouraged the
+                start of his professional music career in the '90s. Initially
+                performing with The Luv Handles and then fronting The Laughing
+                Freemen, his passion has also extended into management,
+                recording, publicity, tech, teaching, and consulting with many
+                musical artists. He enjoys sharing his extensive industry
+                experience with a new generation of performers.
+              </p>
+              <p class="mt-4">
+                Danny has started and maintained many musical relationships,
+                largely due to his pure enjoyment of music: the songs, the
+                artists, the history, and, in particular, the camaraderie and
+                joy. He has been known to create parties from groups of
+                strangers, encouraging an interactive, communal musical
+                experience. Hosting numerous local jams - including currently
+                the weekly Dan's Jam at Eli + Trix in Mahone Bay, Nova Scotia -
+                and a 10-year stint at Long &amp; McQuade further widened
+                Danny's network of friends, fans, and jammers.
+              </p>
+              <p class="mt-4">
+                Whether solo, with an accompanist, or with the full band, Danny
+                connects with an audience as if they were lifelong friends
+                hanging in his living room. He has an uncanny ability to field
+                requests for classic tracks...forever the spontaneous, witty,
+                and professional showman with that uniquely identifiable rich,
+                strong, expressive voice.
+              </p>
+              <p class="mt-4">
+                If you've booked Danny Banfield, be prepared to sing along with
+                songs you forgot you loved. Get ready to dance about, goof
+                around, and maybe even join in the musical fun! You can expect
+                reminiscences, laughter, and new memories with new friends.
+              </p>
+              <p class="mt-5 font-display text-2xl text-[#d8a441]">SING YA THERE!!</p>
+            </div>
+          )}
         </section>
 
         <BookingStrip
