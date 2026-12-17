@@ -137,9 +137,8 @@ export function HomePage() {
             </div>
           )}
           <p class="mt-5 text-[#d8c8af]">
-            Recurring: <strong class="text-[#f5f0e6]">Dan's Jam open mic</strong> every
-            Thursday at Eli + Trix in Mahone Bay — 6 p.m. October to May, 7
-            p.m. June to September. DM Danny to do a set!{" "}
+            Recurring: <strong class="text-[#f5f0e6]">Dan's Jam open mic</strong> —
+            new home coming soon, stay tuned! DM Danny to do a set!{" "}
             <strong class="text-[#f5f0e6]">Kitchen Party</strong> every second
             Friday, 8:30 p.m., at Shipwright Brewery in Lunenburg.
           </p>
@@ -152,8 +151,8 @@ export function HomePage() {
             <article class="rounded-2xl border border-[#d8a441]/40 border-t-4 border-t-[#d8a441] bg-[#140e0a]/90 p-6">
               <h3 class="font-display text-2xl">Dan's Jam — Open Mic</h3>
               <p class="mt-3 text-[#d8c8af]">
-                Open mic Thursdays at Eli + Trix in Mahone Bay. The grooviest musical
-                community in the South Shore.
+                Weekly open mic — new home coming soon, stay tuned. The grooviest
+                musical community in the South Shore.
               </p>
             </article>
             <article class="rounded-2xl border border-[#d8a441]/40 border-t-4 border-t-[#d8a441] bg-[#140e0a]/90 p-6">
@@ -196,7 +195,7 @@ export function HomePage() {
               and consulting.
             </li>
             <li>
-              🎸 Host of the weekly Dan's Jam open mic at Eli + Trix in Mahone Bay and
+              🎸 Host of the weekly Dan's Jam open mic and
               the Shipwright Kitchen Party; fronts Beaver &amp; Tails. Ten years at Long &amp;
               McQuade widened the network of friends, fans, and jammers.
             </li>
@@ -244,7 +243,7 @@ export function HomePage() {
                 joy. He has been known to create parties from groups of
                 strangers, encouraging an interactive, communal musical
                 experience. Hosting numerous local jams - including currently
-                the weekly Dan's Jam open mic at Eli + Trix in Mahone Bay, Nova Scotia,
+                the weekly Dan's Jam open mic,
                 and the Kitchen Party at Shipwright Brewery in Lunenburg - and
                 fronting Beaver &amp; Tails, his all Classic Canadian Content
                 party band, plus a 10-year stint at Long &amp; McQuade further

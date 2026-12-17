@@ -72,32 +72,11 @@ export const gigs = [
     facebook: "https://www.facebook.com/events/1417668196540289/",
   },
   {
-    date: "2027-01-07",
-    title: "Dan's Jam (Open Mic)",
-    act: "Danny Banfield",
-    venue: "eliTrix",
-    time: "6 p.m.",
-  },
-  {
-    date: "2027-01-14",
-    title: "Dan's Jam (Open Mic)",
-    act: "Danny Banfield",
-    venue: "eliTrix",
-    time: "6 p.m.",
-  },
-  {
     date: "2027-01-15",
     title: "Kitchen Party",
     act: "Danny Banfield",
     venue: "shipwright",
     time: "8:30 p.m.",
-  },
-  {
-    date: "2027-01-21",
-    title: "Dan's Jam (Open Mic)",
-    act: "Danny Banfield",
-    venue: "eliTrix",
-    time: "6 p.m.",
   },
   {
     date: "2027-01-23",
@@ -108,13 +87,6 @@ export const gigs = [
     facebook: "https://www.facebook.com/events/1674169973820506/",
   },
   {
-    date: "2027-01-28",
-    title: "Dan's Jam (Open Mic)",
-    act: "Danny Banfield",
-    venue: "eliTrix",
-    time: "6 p.m.",
-  },
-  {
     date: "2027-01-29",
     title: "Kitchen Party",
     act: "Danny Banfield",
@@ -122,32 +94,11 @@ export const gigs = [
     time: "8:30 p.m.",
   },
   {
-    date: "2027-02-04",
-    title: "Dan's Jam (Open Mic)",
-    act: "Danny Banfield",
-    venue: "eliTrix",
-    time: "6 p.m.",
-  },
-  {
-    date: "2027-02-11",
-    title: "Dan's Jam (Open Mic)",
-    act: "Danny Banfield",
-    venue: "eliTrix",
-    time: "6 p.m.",
-  },
-  {
     date: "2027-02-12",
     title: "Kitchen Party",
     act: "Danny Banfield",
     venue: "shipwright",
     time: "8:30 p.m.",
-  },
-  {
-    date: "2027-02-18",
-    title: "Dan's Jam (Open Mic)",
-    act: "Danny Banfield",
-    venue: "eliTrix",
-    time: "6 p.m.",
   },
 ];
 
