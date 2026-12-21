@@ -25,7 +25,7 @@ export function ContactPage(props) {
             <span class="gradient-text font-thin">CONTACT</span>
           </div>
           <div class="flex flex-col md:flex-row flex-wrap md:container md:mx-auto w-full justify-center text-white text-left text-xl my-6 px-8">
-            <div class="flex-col basis-1/4 font-mono">
+            <div class="flex-col basis-full md:basis-1/4 font-mono">
               <p class="py-2 text-3xl font-sans gradient-text">Direct Contact</p>
               <a href="mailto:danny@dannybanfield.com?subject=Website Contact" class="block py-1">
                 danny@dannybanfield.com
@@ -35,7 +35,7 @@ export function ContactPage(props) {
             </div>
 
             {/* <div class="divider divider-horizontal hidden md:inline" /> */}
-            <div class="flex flex-col basis-1/4 px-8 gap-2">
+            <div class="flex flex-col basis-full md:basis-1/4 px-8 gap-2">
               <p class="flex-row py-2 text-3xl gradient-text text-center">Social Media</p>
               <p class="bg-[#faf3e3] text-black text-sm rounded-xl p-2 self-center shadow-lg">
                 <a href="https://www.instagram.com/dannybanfield" class="link">
@@ -64,7 +64,7 @@ export function ContactPage(props) {
             </div>
 
             {/* <div class="divider divider-horizontal hidden lg:inline" /> */}
-            <div class="flex-col basis-1/2 font-thin my-4 text-left">
+            <div class="flex-col basis-full md:basis-1/2 font-thin my-4 text-left">
               <p class="flex-row py-2 text-3xl gradient-text text-center">Book A Show!</p>
               <p class="flex-row py-1">
                 <em>Danny Banfield</em> offers a show for all budgets! Contact Danny through the <em>Book Me!</em> <a href="#book" class="link text-banfield">booking form</a> below!
@@ -80,7 +80,7 @@ export function ContactPage(props) {
           {/* ---------- SONG REQUESTS & BOOKING ---------- */}
           <div class="flex flex-row flex-wrap lg:flex-nowrap text-left px-4">
             {/* ---------- SONG REQUEST ---------- */}
-            <div class="flex flex-col w-1/2 px-4">
+            <div class="flex flex-col w-full lg:w-1/2 px-4">
               <p class="text-2xl font-sans font-bold lg:mt-6">
                 <span class="gradient-text">Live Show Song Request</span>
               </p>
@@ -99,9 +99,9 @@ export function ContactPage(props) {
               </form>
             </div>
 
-            <div id="book" class="divider divider-horizontal mx-1" />
+            <div id="book" class="divider divider-horizontal mx-1 hidden lg:flex" />
             {/* ---------- BOOK ME ---------- */}
-            <div class="flex flex-col w-1/2 px-4">
+            <div class="flex flex-col w-full lg:w-1/2 px-4">
               <p class="text-2xl font-sans font-bold lg:mt-6">
                 <span class="gradient-text">Book Me!</span>
               </p>
@@ -111,22 +111,22 @@ export function ContactPage(props) {
                 Please include details such as where, when, how many people, and times (all details subject to change).
               </p>
               <form action={emailSubmitAction} method="POST" class="flex flex-col border border-solid border-1 p-5">
-                <div class="flex flex-row gap-4">
-                  <div class="flex flex-col w-1/2">
+                <div class="flex flex-col sm:flex-row gap-4">
+                  <div class="flex flex-col w-full sm:w-1/2">
                     <label for="firstname" class="text-white text-lg font-sans">First Name</label>
                     <input id="firstname" name="firstname" type="text" class="text-black text-lg font-sans w-full my-3" />
                   </div>
-                  <div class="flex flex-col w-1/2">
+                  <div class="flex flex-col w-full sm:w-1/2">
                     <label for="lastname" class="text-white text-lg font-sans">Last Name</label>
                     <input id="lastname" name="lastname" type="text" class="text-black text-lg font-sans w-full my-3" />
                   </div>
                 </div>
-                <div class="flex flex-row gap-4">
-                  <div class="flex flex-col w-1/2">
+                <div class="flex flex-col sm:flex-row gap-4">
+                  <div class="flex flex-col w-full sm:w-1/2">
                     <label for="email" class="text-white text-lg font-sans">Email Address *</label>
                     <input id="email" name="email" type="email" class="text-black text-lg font-sans w-full my-3" />
                   </div>
-                  <div class="flex flex-col w-1/2">
+                  <div class="flex flex-col w-full sm:w-1/2">
                     <label for="phone" class="text-white text-lg font-sans">Phone</label>
                     <input id="phone" name="phone" type="text" class="text-black text-lg font-sans w-full my-3" />
                   </div>
