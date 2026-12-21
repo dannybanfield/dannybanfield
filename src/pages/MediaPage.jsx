@@ -147,7 +147,7 @@ export function MediaPage(props) {
               </p>
             </div>
             <div class="flex-col basis-full md:basis-1/2 w-full">
-            <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/75148132&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
+            <iframe width="100%" height="166" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/75148132&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=false"></iframe>
             <div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/banfieldd" title="Danny Banfield" target="_blank" style="color: #cccccc; text-decoration: none;">Danny Banfield</a> · <a href="https://soundcloud.com/banfieldd/poverty-and-providence" title="Poverty and Providence" target="_blank" style="color: #cccccc; text-decoration: none;">Poverty and Providence</a></div>
             </div>
           </div>
@@ -164,7 +164,7 @@ export function MediaPage(props) {
               </p>
             </div>
             <div class="flex-col basis-full md:basis-1/2 w-full">
-            <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/1609378077&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true">
+            <iframe width="100%" height="166" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/1609378077&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=false">
               </iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/banfieldd" title="Danny Banfield" target="_blank" style="color: #cccccc; text-decoration: none;">Danny Banfield</a> · <a href="https://soundcloud.com/banfieldd/lanalanalana" title="Lanalanalana" target="_blank" style="color: #cccccc; text-decoration: none;">Lanalanalana</a></div>
             </div>
           </div>
@@ -178,7 +178,7 @@ export function MediaPage(props) {
               </p>
             </div>
             <div class="flex-col basis-full md:basis-1/2 w-full">
-            <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/749869108&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
+            <iframe width="100%" height="166" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/749869108&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=false"></iframe>
             <div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/banfieldd" title="Danny Banfield" target="_blank" style="color: #cccccc; text-decoration: none;">Danny Banfield</a> · <a href="https://soundcloud.com/banfieldd/have-a-little-faith-in-me-cover" title="Have a Little Faith in Me (Cover)" target="_blank" style="color: #cccccc; text-decoration: none;">Have a Little Faith in Me (Cover)</a></div>
             </div>
           </div>
@@ -195,7 +195,7 @@ export function MediaPage(props) {
               </p>
             </div>
             <div class="flex-col basis-full md:basis-1/2 w-full">
-            <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/749860198&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
+            <iframe width="100%" height="166" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/749860198&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=false"></iframe>
             <div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/banfieldd" title="Danny Banfield" target="_blank" style="color: #cccccc; text-decoration: none;">Danny Banfield</a> · <a href="https://soundcloud.com/banfieldd/porcupinejan26-2020" title="Porcupine" target="_blank" style="color: #cccccc; text-decoration: none;">Porcupine</a></div>
             </div>
           </div>
@@ -210,7 +210,7 @@ export function MediaPage(props) {
               </p>
             </div>
             <div class="flex-col basis-full md:basis-1/2 w-full">
-            <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/75149466&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
+            <iframe width="100%" height="166" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/75149466&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=false"></iframe>
             <div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/banfieldd" title="Danny Banfield" target="_blank" style="color: #cccccc; text-decoration: none;">Danny Banfield</a> · <a href="https://soundcloud.com/banfieldd/warlock-hunt" title="Warlock Hunt" target="_blank" style="color: #cccccc; text-decoration: none;">Warlock Hunt</a></div>
             </div>
           </div>
@@ -224,7 +224,7 @@ export function MediaPage(props) {
               </p>
             </div>
             <div class="flex-col basis-full md:basis-1/2 w-full">
-            <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/75147060&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
+            <iframe width="100%" height="166" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/75147060&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=false"></iframe>
             <div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/banfieldd" title="Danny Banfield" target="_blank" style="color: #cccccc; text-decoration: none;">Danny Banfield</a> · <a href="https://soundcloud.com/banfieldd/another-part-of-your-heartbeat" title="Another Part of your Heartbeat" target="_blank" style="color: #cccccc; text-decoration: none;">Another Part of your Heartbeat</a></div>
             </div>
           </div>
@@ -235,7 +235,7 @@ export function MediaPage(props) {
               </p>
             </div>
             <div class="flex-col basis-full md:basis-1/2 w-full">
-            <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/75150531&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
+            <iframe width="100%" height="166" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/75150531&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=false"></iframe>
             <div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/banfieldd" title="Danny Banfield" target="_blank" style="color: #cccccc; text-decoration: none;">Danny Banfield</a> · <a href="https://soundcloud.com/banfieldd/wash-me-away" title="Wash Me Away" target="_blank" style="color: #cccccc; text-decoration: none;">Wash Me Away</a></div>
             </div>
           </div>
