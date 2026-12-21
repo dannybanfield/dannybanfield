@@ -138,7 +138,8 @@ export function HomePage() {
           )}
           <p class="mt-5 text-[#d8c8af]">
             Recurring: <strong class="text-[#f5f0e6]">Dan's Jam open mic</strong> —
-            new home coming soon, stay tuned! DM Danny to do a set!{" "}
+            every other Thursday, 6–9 p.m., at The Mug &amp; Anchor in Mahone
+            Bay. DM Danny or Darlene to do a set!{" "}
             <strong class="text-[#f5f0e6]">Kitchen Party</strong> every second
             Friday, 8:30 p.m., at Shipwright Brewery in Lunenburg.
           </p>
@@ -151,8 +152,8 @@ export function HomePage() {
             <article class="rounded-2xl border border-[#d8a441]/40 border-t-4 border-t-[#d8a441] bg-[#140e0a]/90 p-6">
               <h3 class="font-display text-2xl">Dan's Jam — Open Mic</h3>
               <p class="mt-3 text-[#d8c8af]">
-                Weekly open mic — new home coming soon, stay tuned. The grooviest
-                musical community in the South Shore.
+                Every other Thursday, 6–9 p.m., at The Mug &amp; Anchor in
+                Mahone Bay. The grooviest musical community in the South Shore.
               </p>
             </article>
             <article class="rounded-2xl border border-[#d8a441]/40 border-t-4 border-t-[#d8a441] bg-[#140e0a]/90 p-6">
@@ -195,7 +196,7 @@ export function HomePage() {
               and consulting.
             </li>
             <li>
-              🎸 Host of the weekly Dan's Jam open mic and
+              🎸 Host of the Dan's Jam open mic and
               the Shipwright Kitchen Party; fronts Beaver &amp; Tails. Ten years at Long &amp;
               McQuade widened the network of friends, fans, and jammers.
             </li>
@@ -243,7 +244,7 @@ export function HomePage() {
                 joy. He has been known to create parties from groups of
                 strangers, encouraging an interactive, communal musical
                 experience. Hosting numerous local jams - including currently
-                the weekly Dan's Jam open mic,
+                the Dan's Jam open mic at The Mug & Anchor in Mahone Bay,
                 and the Kitchen Party at Shipwright Brewery in Lunenburg - and
                 fronting Beaver &amp; Tails, his all Classic Canadian Content
                 party band, plus a 10-year stint at Long &amp; McQuade further

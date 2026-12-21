@@ -6,6 +6,7 @@ import shipwrightLogo from "~/assets/venues/shipwright.jpg";
 import focsleLogo from "~/assets/venues/focsle.jpg";
 import chesterLegionLogo from "~/assets/venues/chester-legion.jpg";
 import trellisLogo from "~/assets/venues/trellis.jpg";
+import mugAnchorLogo from "~/assets/venues/mug-anchor.jpg";
 
 export const venues = {
   eliTrix: {
@@ -31,6 +32,12 @@ export const venues = {
     town: "Chester",
     address: "14 Union St, Chester, NS B0J 1J0",
     logo: chesterLegionLogo,
+  },
+  mugAnchor: {
+    name: "The Mug & Anchor",
+    town: "Mahone Bay",
+    address: "643 Main St, Mahone Bay, NS",
+    logo: mugAnchorLogo,
   },
   trellis: {
     name: "The New Trellis Cafe",
@@ -72,6 +79,13 @@ export const gigs = [
     facebook: "https://www.facebook.com/events/1417668196540289/",
   },
   {
+    date: "2027-01-14",
+    title: "Dan's Jam (Open Mic)",
+    act: "Danny Banfield",
+    venue: "mugAnchor",
+    time: "6–9 p.m.",
+  },
+  {
     date: "2027-01-15",
     title: "Kitchen Party",
     act: "Danny Banfield",
@@ -87,6 +101,13 @@ export const gigs = [
     facebook: "https://www.facebook.com/events/1674169973820506/",
   },
   {
+    date: "2027-01-28",
+    title: "Dan's Jam (Open Mic)",
+    act: "Danny Banfield",
+    venue: "mugAnchor",
+    time: "6–9 p.m.",
+  },
+  {
     date: "2027-01-29",
     title: "Kitchen Party",
     act: "Danny Banfield",
@@ -94,11 +115,25 @@ export const gigs = [
     time: "8:30 p.m.",
   },
   {
+    date: "2027-02-11",
+    title: "Dan's Jam (Open Mic)",
+    act: "Danny Banfield",
+    venue: "mugAnchor",
+    time: "6–9 p.m.",
+  },
+  {
     date: "2027-02-12",
     title: "Kitchen Party",
     act: "Danny Banfield",
     venue: "shipwright",
     time: "8:30 p.m.",
+  },
+  {
+    date: "2027-02-25",
+    title: "Dan's Jam (Open Mic)",
+    act: "Danny Banfield",
+    venue: "mugAnchor",
+    time: "6–9 p.m.",
   },
 ];
 
