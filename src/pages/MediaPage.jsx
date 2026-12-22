@@ -6,6 +6,7 @@ import { Navbar } from "~/components/Navbar";
 import { vinylBackgroundStyle } from "~/components/SiteChrome";
 import { BackToTop } from "~/components/BackToTop";
 import { SpotifyTrack } from "~/components/SpotifyTrack";
+import { SoundCloudTrack } from "~/components/SoundCloudTrack";
 import { SlideShow } from "~/components/SlideShow";
 
 import img01 from "~/assets/portfolio/01-PromoPic.jpg";
@@ -147,8 +148,7 @@ export function MediaPage(props) {
               </p>
             </div>
             <div class="flex-col basis-full md:basis-1/2 w-full">
-            <iframe width="100%" height="166" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/75148132&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=false"></iframe>
-            <div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/banfieldd" title="Danny Banfield" target="_blank" style="color: #cccccc; text-decoration: none;">Danny Banfield</a> · <a href="https://soundcloud.com/banfieldd/poverty-and-providence" title="Poverty and Providence" target="_blank" style="color: #cccccc; text-decoration: none;">Poverty and Providence</a></div>
+            <SoundCloudTrack track="75148132" slug="poverty-and-providence" title="Poverty and Providence" artwork="https://i1.sndcdn.com/artworks-7VLW7jiNHORXH602-PMnuhw-t500x500.jpg" />
             </div>
           </div>
           <div class="flex flex-col md:flex-row md:container md:mx-auto w-full justify-center text-white text-left md:text-right text-l my-6 px-4 md:px-8 gap-4">
@@ -164,8 +164,7 @@ export function MediaPage(props) {
               </p>
             </div>
             <div class="flex-col basis-full md:basis-1/2 w-full">
-            <iframe width="100%" height="166" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/1609378077&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=false">
-              </iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/banfieldd" title="Danny Banfield" target="_blank" style="color: #cccccc; text-decoration: none;">Danny Banfield</a> · <a href="https://soundcloud.com/banfieldd/lanalanalana" title="Lanalanalana" target="_blank" style="color: #cccccc; text-decoration: none;">Lanalanalana</a></div>
+            <SoundCloudTrack track="1609378077" slug="lanalanalana" title="Lanalanalana" artwork="https://i1.sndcdn.com/artworks-0EhDVBWquHebwb0y-qkbEcw-t500x500.jpg" />
             </div>
           </div>
           <div class="flex flex-col md:flex-row md:container md:mx-auto w-full justify-center text-white text-left md:text-right text-l my-6 px-4 md:px-8 gap-4">
@@ -178,8 +177,7 @@ export function MediaPage(props) {
               </p>
             </div>
             <div class="flex-col basis-full md:basis-1/2 w-full">
-            <iframe width="100%" height="166" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/749869108&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=false"></iframe>
-            <div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/banfieldd" title="Danny Banfield" target="_blank" style="color: #cccccc; text-decoration: none;">Danny Banfield</a> · <a href="https://soundcloud.com/banfieldd/have-a-little-faith-in-me-cover" title="Have a Little Faith in Me (Cover)" target="_blank" style="color: #cccccc; text-decoration: none;">Have a Little Faith in Me (Cover)</a></div>
+            <SoundCloudTrack track="749869108" slug="have-a-little-faith-in-me-cover" title="Have a Little Faith in Me (Cover)" artwork="https://i1.sndcdn.com/artworks-qvkBHwYEuqP2TPRi-QwVZCA-t500x500.jpg" />
             </div>
           </div>
           <div class="flex flex-col md:flex-row md:container md:mx-auto w-full justify-center text-white text-left md:text-right text-l my-6 px-4 md:px-8 gap-4">
@@ -195,8 +193,7 @@ export function MediaPage(props) {
               </p>
             </div>
             <div class="flex-col basis-full md:basis-1/2 w-full">
-            <iframe width="100%" height="166" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/749860198&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=false"></iframe>
-            <div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/banfieldd" title="Danny Banfield" target="_blank" style="color: #cccccc; text-decoration: none;">Danny Banfield</a> · <a href="https://soundcloud.com/banfieldd/porcupinejan26-2020" title="Porcupine" target="_blank" style="color: #cccccc; text-decoration: none;">Porcupine</a></div>
+            <SoundCloudTrack track="749860198" slug="porcupinejan26-2020" title="Porcupine" artwork="https://i1.sndcdn.com/artworks-CNaizwEYRIYpz1LK-di0thQ-t500x500.jpg" />
             </div>
           </div>
           <div class="flex flex-col md:flex-row md:container md:mx-auto w-full justify-center text-white text-left md:text-right text-l my-6 px-4 md:px-8 gap-4">
@@ -210,8 +207,7 @@ export function MediaPage(props) {
               </p>
             </div>
             <div class="flex-col basis-full md:basis-1/2 w-full">
-            <iframe width="100%" height="166" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/75149466&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=false"></iframe>
-            <div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/banfieldd" title="Danny Banfield" target="_blank" style="color: #cccccc; text-decoration: none;">Danny Banfield</a> · <a href="https://soundcloud.com/banfieldd/warlock-hunt" title="Warlock Hunt" target="_blank" style="color: #cccccc; text-decoration: none;">Warlock Hunt</a></div>
+            <SoundCloudTrack track="75149466" slug="warlock-hunt" title="Warlock Hunt" artwork="https://i1.sndcdn.com/artworks-xi9ftoFpoS9M1DTh-E4269Q-t500x500.jpg" />
             </div>
           </div>
           <div class="flex flex-col md:flex-row md:container md:mx-auto w-full justify-center text-white text-left md:text-right text-l my-6 px-4 md:px-8 gap-4">
@@ -224,8 +220,7 @@ export function MediaPage(props) {
               </p>
             </div>
             <div class="flex-col basis-full md:basis-1/2 w-full">
-            <iframe width="100%" height="166" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/75147060&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=false"></iframe>
-            <div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/banfieldd" title="Danny Banfield" target="_blank" style="color: #cccccc; text-decoration: none;">Danny Banfield</a> · <a href="https://soundcloud.com/banfieldd/another-part-of-your-heartbeat" title="Another Part of your Heartbeat" target="_blank" style="color: #cccccc; text-decoration: none;">Another Part of your Heartbeat</a></div>
+            <SoundCloudTrack track="75147060" slug="another-part-of-your-heartbeat" title="Another Part of your Heartbeat" artwork="https://i1.sndcdn.com/artworks-Y3hVxFilOU4MwHt9-pSnUIw-t500x500.jpg" />
             </div>
           </div>
           <div class="flex flex-col md:flex-row md:container md:mx-auto w-full justify-center text-white text-left md:text-right text-l my-6 px-4 md:px-8 gap-4">
@@ -235,8 +230,7 @@ export function MediaPage(props) {
               </p>
             </div>
             <div class="flex-col basis-full md:basis-1/2 w-full">
-            <iframe width="100%" height="166" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/75150531&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=false"></iframe>
-            <div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/banfieldd" title="Danny Banfield" target="_blank" style="color: #cccccc; text-decoration: none;">Danny Banfield</a> · <a href="https://soundcloud.com/banfieldd/wash-me-away" title="Wash Me Away" target="_blank" style="color: #cccccc; text-decoration: none;">Wash Me Away</a></div>
+            <SoundCloudTrack track="75150531" slug="wash-me-away" title="Wash Me Away" artwork="https://i1.sndcdn.com/artworks-KnUDx6gZ0wQoAS1x-qUOeyg-t500x500.jpg" />
             </div>
           </div>
           
