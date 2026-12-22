@@ -47,6 +47,9 @@ export const venues = {
   },
 };
 
+export const DANS_JAM_FACEBOOK_GROUP =
+  "https://www.facebook.com/groups/2760153697717113";
+
 export const gigs = [
   {
     date: "2026-12-17",
@@ -54,6 +57,7 @@ export const gigs = [
     act: "Danny Banfield",
     venue: "eliTrix",
     time: "6 p.m.",
+    facebookGroup: DANS_JAM_FACEBOOK_GROUP,
   },
   {
     date: "2026-12-18",
@@ -84,6 +88,7 @@ export const gigs = [
     act: "Danny Banfield",
     venue: "mugAnchor",
     time: "6–9 p.m.",
+    facebookGroup: DANS_JAM_FACEBOOK_GROUP,
   },
   {
     date: "2027-01-15",
@@ -106,6 +111,7 @@ export const gigs = [
     act: "Danny Banfield",
     venue: "mugAnchor",
     time: "6–9 p.m.",
+    facebookGroup: DANS_JAM_FACEBOOK_GROUP,
   },
   {
     date: "2027-01-29",
@@ -120,6 +126,7 @@ export const gigs = [
     act: "Danny Banfield",
     venue: "mugAnchor",
     time: "6–9 p.m.",
+    facebookGroup: DANS_JAM_FACEBOOK_GROUP,
   },
   {
     date: "2027-02-12",
@@ -134,6 +141,7 @@ export const gigs = [
     act: "Danny Banfield",
     venue: "mugAnchor",
     time: "6–9 p.m.",
+    facebookGroup: DANS_JAM_FACEBOOK_GROUP,
   },
 ];
 

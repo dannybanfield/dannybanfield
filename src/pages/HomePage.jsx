@@ -20,6 +20,11 @@ function CompactGigRow(props) {
         <a class="font-semibold text-[#d8a441] hover:underline" href={mapsUrl(venue())} target="_blank" rel="noreferrer">
           📍 Map
         </a>
+        {props.gig.facebookGroup && (
+          <a class="font-semibold text-[#d8a441] hover:underline" href={props.gig.facebookGroup} target="_blank" rel="noreferrer">
+            Dan's Jam Facebook group
+          </a>
+        )}
         {props.gig.facebook && (
           <a class="font-semibold text-[#d8a441] hover:underline" href={props.gig.facebook} target="_blank" rel="noreferrer">
             Facebook event
