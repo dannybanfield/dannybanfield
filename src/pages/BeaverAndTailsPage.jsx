@@ -4,6 +4,8 @@ import { PageShell, GigCard, BookingStrip } from "~/components/SiteChrome";
 import { upcomingGigs } from "~/data/gigs";
 import BeaverLogo from "~/assets/beaver-tails-logo.png";
 import BeaverPoster from "~/assets/beaver-tails-poster.jpg";
+import BeaverFivePromo from "~/assets/beaver-tails-five-promo.jpg";
+import BeaverSixPromo from "~/assets/beaver-tails-six-promo.jpg";
 
 const LINEUP = [
   ["Gerry Albert", "Lead Guitar, Vocals"],
@@ -11,6 +13,7 @@ const LINEUP = [
   ["Bob Landry", "Bass, Vocals"],
   ["Darlene Guité", "Percussion, Vocals"],
   ["Mike MacKinnon", "Drums, Vocals"],
+  ["Rus Winham", "Tech, Multi-instrumentalist (not pictured)"],
 ];
 
 export function BeaverAndTailsPage() {
@@ -66,7 +69,7 @@ export function BeaverAndTailsPage() {
             />
           </div>
           <div>
-            <h2 class="font-display text-4xl text-[#d8a441]">Meet the band</h2>
+            <h2 class="font-display text-4xl text-[#d8a441]">Meet the band (L–R)</h2>
             <ul class="mt-6 space-y-5">
               <For each={LINEUP}>
                 {([name, role]) => (
@@ -80,6 +83,59 @@ export function BeaverAndTailsPage() {
                 )}
               </For>
             </ul>
+          </div>
+        </section>
+
+        <section class="py-6">
+          <h2 class="font-display text-4xl text-[#d8a441]">Promo photos</h2>
+          <p class="mt-3 text-[#d8c8af]">
+            Booking us or promoting a show? Feel free to save these photos for
+            promotional use.
+          </p>
+          <div class="mt-6 grid items-start gap-8 md:grid-cols-2">
+            <figure>
+              <a href={BeaverFivePromo} download="beaver-tails-five-promo.jpg">
+                <img
+                  src={BeaverFivePromo}
+                  alt="Beaver & Tails — the five-piece band in Canada gear in front of Canadian flags, instruments and beavers"
+                  class="w-full rounded-3xl border-2 border-[#d8a441]/70 shadow-2xl"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption class="mt-3 text-sm text-[#d8c8af]">
+                Beaver &amp; Tails (L–R: Mike MacKinnon, Danny Banfield,
+                Darlene Guité, Bob Landry, Gerry Albert).{" "}
+                <a
+                  href={BeaverFivePromo}
+                  download="beaver-tails-five-promo.jpg"
+                  class="font-semibold text-[#d8a441] hover:underline"
+                >
+                  Download hi-res
+                </a>
+              </figcaption>
+            </figure>
+            <figure>
+              <a href={BeaverSixPromo} download="beaver-tails-six-promo.jpg">
+                <img
+                  src={BeaverSixPromo}
+                  alt="Beaver & Tails with tech and multi-instrumentalist Rus Winham, in front of Canadian flags, instruments and beavers"
+                  class="w-full rounded-3xl border-2 border-[#d8a441]/70 shadow-2xl"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption class="mt-3 text-sm text-[#d8c8af]">
+                Beaver &amp; Tails with Rus Winham (L–R: Mike MacKinnon,
+                Darlene Guité, Bob Landry, Gerry Albert, Rus Winham, Danny
+                Banfield).{" "}
+                <a
+                  href={BeaverSixPromo}
+                  download="beaver-tails-six-promo.jpg"
+                  class="font-semibold text-[#d8a441] hover:underline"
+                >
+                  Download hi-res
+                </a>
+              </figcaption>
+            </figure>
           </div>
         </section>
 
